@@ -75,7 +75,7 @@ export function createFallingStars(
       z: depthCenter + Math.sin(angle) * depth,
       speed: 0.22 + (index % 5) * 0.045,
       rotation: angle,
-      size: 0.8 + (index % 4) * 0.18,
+      size: 0.35 + (index % 4) * 0.08,
     }
     stars.push(star)
     dummy.position.set(star.x, star.y, star.z)
