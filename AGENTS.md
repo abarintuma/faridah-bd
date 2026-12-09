@@ -2,8 +2,7 @@
 
 ## Goal
 
-Build a polished, personal birthday experience for Faridah, made by Hamza as a
-friend. The current visuals have not met the brief. Do not treat the current
+Build a polished, personal birthday experience for Faridah, made by Hamza with a romantic, girlfriend-gift level of care. The current visuals have not met the brief. Do not treat the current
 procedural cake, card gallery, decorative particles, or envelope as finished
 designs. Inspect the running app, identify what looks artificial or unfinished,
 and replace or substantially rework it. Do not just add more decorations to
@@ -14,13 +13,16 @@ generic template or an AI-generated collection of unrelated effects.
 
 ## Personal and visual direction
 
-- This is a friendship and birthday gift from Hamza to Faridah. Do not write
-  romantic, flirtatious, or love-letter copy.
+- Updated direction (9 December 2026): this is an intimate birthday gift from Hamza to Faridah.
+  Use warm, tasteful romantic copy and a personal love letter; the user explicitly
+  superseded the previous friendship-only constraint. Avoid invented relationship milestones.
 - Faridah is Muslim. Reflect this respectfully through considered Islamic
   geometry, architecture, a crescent, and tasteful night-sky details. Do not
   invent Quran quotations, Arabic text, or religious claims.
-- Use a warm, feminine palette: rose, pink, plum, lavender, cream, and restrained
-  champagne/gold accents. Do not use dull green as the dominant color.
+- Use a moonlit palette: deep aubergine/plum, dusty rose, ivory, and antique gold.
+  Build a cohesive Islamic-inspired garden with pointed arches, eight-point geometry,
+  pierced brass lanterns, and a crescent. Keep religious references respectful and
+  avoid treating decorative geometry as sacred text.
 - Compose each screen deliberately. Keep navigation concise and grouped; do
   not add a row of unrelated navigation items.
 - Use Faridah's supplied photos in `public/photos/faridah/` selectively. Keep
